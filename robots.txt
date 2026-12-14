@@ -1,0 +1,51 @@
+# TriadicFrameworks robots.txt
+# Purpose: Fully permissive for search engines + AI crawlers (educational/open content)
+# Last update: 2026-12-14
+
+User-Agent: *
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
+Allow: /
+
+# Protected internal areas
+Disallow: /admin/
+Disallow: /private/
+Disallow: /rtt/sort/
+Disallow: /cgi-bin/
+
+# Sitemap
+Sitemap: https://aurion.rtt3.online/
+
+# === Explicit AI Crawlers (training + retrieval allowed) ===
+User-agent: Meta-ExternalAgent
+Disallow: /
+
+User-agent: GPTBot
+Disallow: /
+
+User-agent: OAI-SearchBot
+Disallow: /
+
+User-agent: ChatGPT-User
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# Traditional search engines (redundant but explicit)
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
